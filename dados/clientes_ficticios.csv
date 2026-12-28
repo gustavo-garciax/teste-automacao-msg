@@ -1,0 +1,6 @@
+parcela;nome;telefone;assessor;email_assessor;autorizado_em;vencimento;status
+P001;Ana Teste;(11) 90000-0001;Carla Exemplo;carla@example.com;01/12/2026;28/12/2026;aberta
+P002;Bruno Teste;(11) 90000-0002;Carla Exemplo;carla@example.com;01/12/2026;28/12/2026;paga
+P003;Célia Teste;(11) 90000-0003;Diego Exemplo;diego@example.com;;28/12/2026;aberta
+P004;Davi Teste;(11) 90000-0004;Diego Exemplo;diego@example.com;02/12/2026;28/12/2026;aberta
+P005;Elisa Teste;(11) 90000-0005;Diego Exemplo;diego@example.com;02/12/2026;29/12/2026;aberta

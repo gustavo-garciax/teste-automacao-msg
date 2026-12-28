@@ -3,7 +3,15 @@
 .env.*
 !.env.example
 
+# Dados: só a planilha fictícia pode ir para o Git
+*.db
+*.csv
+*.xlsx
+*.xls
+!dados/clientes_ficticios.csv
+
 # Dependências e ambientes
 node_modules/
 .venv/
 __pycache__/
+.pytest_cache/
