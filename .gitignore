@@ -1,0 +1,9 @@
+# Segredos e configuração local
+.env
+.env.*
+!.env.example
+
+# Dependências e ambientes
+node_modules/
+.venv/
+__pycache__/
